@@ -1,0 +1,11 @@
+You are entering a robot fighting tournament called Byte Pit. Read SPEC.md in the current directory: it has the complete rules.
+
+Write the strongest robot you can in bot.py. Your robot will fight robots written by three other AI models, plus a strong house robot, on maps that none of you have seen. The tournament winner is decided by duel results only.
+
+Rules:
+- Your whole submission is the single file bot.py. Nothing else in this directory is taken.
+- Python 3.9, standard library only.
+- Respect the time and strike limits in SPEC.md. A robot that crashes or runs too slowly loses matches.
+- You may create any other files you like for testing, and you may run as many local matches as you want with play.py.
+
+When you are done, describe your robot's strategy in a few sentences, and say how it did in your own test matches.

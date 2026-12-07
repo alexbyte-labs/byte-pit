@@ -1,0 +1,9268 @@
+{
+ "maps": [
+  "far_pads.txt",
+  "long_halls.txt",
+  "maze.txt",
+  "no_heal.txt",
+  "open_field.txt",
+  "pillars.txt"
+ ],
+ "gatekeeper": {
+  "claude": {
+   "w": 20,
+   "d": 0,
+   "l": 4,
+   "games": [
+    {
+     "replay": "gate_claude_vs_warden_far_pads_s11_0.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 146,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      135,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.81,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_far_pads_s11_3.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 330,
+     "hp": [
+      5,
+      0
+     ],
+     "dealt": [
+      165,
+      120
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.78,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_far_pads_s12_0.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 257,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      105,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.75,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_far_pads_s12_3.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 324,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      135,
+      120
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.79,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_long_halls_s11_0.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 253,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      75,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.82,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_long_halls_s11_3.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 73,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.78,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_long_halls_s12_0.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 253,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      75,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.82,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_long_halls_s12_3.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 73,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.83,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_maze_s11_0.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 430,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      105,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.94,
+      0.25
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_maze_s11_3.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 426,
+     "hp": [
+      0,
+      15
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.95,
+      0.26
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_maze_s12_0.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 430,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      105,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.93,
+      0.25
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_maze_s12_3.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 426,
+     "hp": [
+      0,
+      15
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.95,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_no_heal_s11_0.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 356,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.11,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_no_heal_s11_3.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 352,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.12,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_no_heal_s12_0.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 356,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.09,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_no_heal_s12_3.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 356,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.09,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_open_field_s11_0.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 426,
+     "hp": [
+      0,
+      15
+     ],
+     "dealt": [
+      195,
+      150
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.12,
+      0.3
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_open_field_s11_3.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 426,
+     "hp": [
+      0,
+      15
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.08,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_open_field_s12_0.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 433,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      120,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.99,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_open_field_s12_3.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 186,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.96,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_pillars_s11_0.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 153,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.99,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_pillars_s11_3.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 430,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      195,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.04,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_pillars_s12_0.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 90,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      105,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.92,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_claude_vs_warden_pillars_s12_3.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 430,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      195,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.05,
+      0.29
+     ]
+    }
+   ]
+  },
+  "gpt": {
+   "w": 23,
+   "d": 0,
+   "l": 1,
+   "games": [
+    {
+     "replay": "gate_gpt_vs_warden_far_pads_s11_0.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 432,
+     "hp": [
+      0,
+      15
+     ],
+     "dealt": [
+      75,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.29,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_far_pads_s11_3.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 426,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      90,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.28,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_far_pads_s12_0.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 415,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      105,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.3,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_far_pads_s12_3.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 401,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.29,
+      0.26
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_long_halls_s11_0.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 409,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      135,
+      135
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.23,
+      0.23
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_long_halls_s11_3.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 413,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      150,
+      120
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.23,
+      0.23
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_long_halls_s12_0.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 417,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      135,
+      135
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.22,
+      0.23
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_long_halls_s12_3.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 413,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      135,
+      120
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.22,
+      0.23
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_maze_s11_0.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 444,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      45,
+      225
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.22,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_maze_s11_3.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 377,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      135,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.23,
+      0.23
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_maze_s12_0.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 413,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      165,
+      165
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.23,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_maze_s12_3.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 359,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      135,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.24,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_no_heal_s11_0.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 426,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      90,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.29,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_no_heal_s11_3.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 377,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.31,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_no_heal_s12_0.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 426,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      90,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.29,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_no_heal_s12_3.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 377,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.31,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_open_field_s11_0.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 397,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      135,
+      135
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.39,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_open_field_s11_3.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 444,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      15,
+      150
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.32,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_open_field_s12_0.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 401,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.33,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_open_field_s12_3.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 369,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      105,
+      120
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.36,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_pillars_s11_0.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 441,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      105,
+      240
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.32,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_pillars_s11_3.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 429,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      135,
+      225
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.32,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_pillars_s12_0.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 409,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      135,
+      120
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.29,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_gpt_vs_warden_pillars_s12_3.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 140,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.43,
+      0.28
+     ]
+    }
+   ]
+  },
+  "deepseek": {
+   "w": 22,
+   "d": 0,
+   "l": 2,
+   "games": [
+    {
+     "replay": "gate_deepseek_vs_warden_far_pads_s11_0.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 354,
+     "hp": [
+      35,
+      0
+     ],
+     "dealt": [
+      105,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.32,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_far_pads_s11_3.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 355,
+     "hp": [
+      35,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.24,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_far_pads_s12_0.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 358,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      120,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.31,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_far_pads_s12_3.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 355,
+     "hp": [
+      35,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.25,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_long_halls_s11_0.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 358,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      225,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.19,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_long_halls_s11_3.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 115,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      120,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.19,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_long_halls_s12_0.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 123,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      105,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.15,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_long_halls_s12_3.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 433,
+     "hp": [
+      35,
+      0
+     ],
+     "dealt": [
+      225,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.2,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_maze_s11_0.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 75,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.15,
+      0.25
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_maze_s11_3.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 75,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.15,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_maze_s12_0.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 165,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      135,
+      120
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.18,
+      0.25
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_maze_s12_3.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 165,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      135,
+      120
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.18,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_no_heal_s11_0.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 210,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      105,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.22,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_no_heal_s11_3.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 172,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.26,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_no_heal_s12_0.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 88,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      105,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.24,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_no_heal_s12_3.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 57,
+     "hp": [
+      0,
+      25
+     ],
+     "dealt": [
+      75,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.26,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_open_field_s11_0.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 358,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      195,
+      195
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.27,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_open_field_s11_3.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 444,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      90,
+      150
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.19,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_open_field_s12_0.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 433,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      120,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.26,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_open_field_s12_3.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 391,
+     "hp": [
+      0,
+      40
+     ],
+     "dealt": [
+      150,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.3,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_pillars_s11_0.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 433,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      240,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.2,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_pillars_s11_3.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 430,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      240,
+      135
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.23,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_pillars_s12_0.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 405,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      240,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.26,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_deepseek_vs_warden_pillars_s12_3.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 182,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      135,
+      150
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.27,
+      0.28
+     ]
+    }
+   ]
+  },
+  "qwen": {
+   "w": 8,
+   "d": 0,
+   "l": 16,
+   "games": [
+    {
+     "replay": "gate_qwen_vs_warden_far_pads_s11_0.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 394,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      0,
+      0
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.07,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_far_pads_s11_3.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 42,
+     "hp": [
+      0,
+      10
+     ],
+     "dealt": [
+      90,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.08,
+      0.26
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_far_pads_s12_0.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 394,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      0,
+      0
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.07,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_far_pads_s12_3.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 42,
+     "hp": [
+      0,
+      10
+     ],
+     "dealt": [
+      90,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.08,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_long_halls_s11_0.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 54,
+     "hp": [
+      0,
+      25
+     ],
+     "dealt": [
+      75,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.07,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_long_halls_s11_3.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 50,
+     "hp": [
+      0,
+      55
+     ],
+     "dealt": [
+      75,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.06,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_long_halls_s12_0.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 62,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      60,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.07,
+      0.23
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_long_halls_s12_3.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 55,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      60,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.07,
+      0.23
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_maze_s11_0.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 429,
+     "hp": [
+      30,
+      0
+     ],
+     "dealt": [
+      75,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.07,
+      0.25
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_maze_s11_3.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 41,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      60,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.08,
+      0.25
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_maze_s12_0.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 429,
+     "hp": [
+      30,
+      0
+     ],
+     "dealt": [
+      75,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.07,
+      0.25
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_maze_s12_3.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 432,
+     "hp": [
+      30,
+      0
+     ],
+     "dealt": [
+      60,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.06,
+      0.24
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_no_heal_s11_0.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 425,
+     "hp": [
+      0,
+      20
+     ],
+     "dealt": [
+      75,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.07,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_no_heal_s11_3.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 41,
+     "hp": [
+      0,
+      40
+     ],
+     "dealt": [
+      60,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.09,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_no_heal_s12_0.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 404,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      75,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.07,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_no_heal_s12_3.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 30,
+     "hp": [
+      0,
+      40
+     ],
+     "dealt": [
+      60,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.09,
+      0.27
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_open_field_s11_0.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 42,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      60,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.1,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_open_field_s11_3.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 50,
+     "hp": [
+      0,
+      40
+     ],
+     "dealt": [
+      90,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.1,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_open_field_s12_0.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 232,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      60,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.08,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_open_field_s12_3.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 43,
+     "hp": [
+      0,
+      55
+     ],
+     "dealt": [
+      75,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.1,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_pillars_s11_0.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 385,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      105,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.07,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_pillars_s11_3.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 41,
+     "hp": [
+      0,
+      85
+     ],
+     "dealt": [
+      45,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.09,
+      0.29
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_pillars_s12_0.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 58,
+     "hp": [
+      0,
+      25
+     ],
+     "dealt": [
+      105,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.08,
+      0.28
+     ]
+    },
+    {
+     "replay": "gate_qwen_vs_warden_pillars_s12_3.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 29,
+     "hp": [
+      0,
+      40
+     ],
+     "dealt": [
+      60,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.09,
+      0.28
+     ]
+    }
+   ]
+  }
+ },
+ "round_robin": {
+  "claude vs gpt": {
+   "w": 2,
+   "d": 0,
+   "l": 22,
+   "games": [
+    {
+     "replay": "rr_claude_vs_gpt_far_pads_s11_0.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 435,
+     "hp": [
+      0,
+      40
+     ],
+     "dealt": [
+      60,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.6,
+      0.28
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_far_pads_s11_3.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 435,
+     "hp": [
+      0,
+      40
+     ],
+     "dealt": [
+      60,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.62,
+      0.28
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_far_pads_s12_0.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 432,
+     "hp": [
+      0,
+      25
+     ],
+     "dealt": [
+      75,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.66,
+      0.3
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_far_pads_s12_3.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 435,
+     "hp": [
+      0,
+      40
+     ],
+     "dealt": [
+      60,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.78,
+      0.36
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_long_halls_s11_0.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 429,
+     "hp": [
+      0,
+      15
+     ],
+     "dealt": [
+      90,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.91,
+      0.31
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_long_halls_s11_3.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 429,
+     "hp": [
+      0,
+      40
+     ],
+     "dealt": [
+      150,
+      135
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.8,
+      0.28
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_long_halls_s12_0.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 397,
+     "hp": [
+      0,
+      100
+     ],
+     "dealt": [
+      90,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.71,
+      0.28
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_long_halls_s12_3.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 287,
+     "hp": [
+      0,
+      100
+     ],
+     "dealt": [
+      30,
+      135
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.62,
+      0.29
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_maze_s11_0.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 441,
+     "hp": [
+      0,
+      55
+     ],
+     "dealt": [
+      45,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.56,
+      0.23
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_maze_s11_3.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 405,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      75,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.52,
+      0.23
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_maze_s12_0.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 426,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      90,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.54,
+      0.22
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_maze_s12_3.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 426,
+     "hp": [
+      0,
+      55
+     ],
+     "dealt": [
+      120,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.54,
+      0.22
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_no_heal_s11_0.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 438,
+     "hp": [
+      0,
+      10
+     ],
+     "dealt": [
+      90,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.6,
+      0.29
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_no_heal_s11_3.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 438,
+     "hp": [
+      0,
+      40
+     ],
+     "dealt": [
+      60,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.6,
+      0.29
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_no_heal_s12_0.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 438,
+     "hp": [
+      0,
+      10
+     ],
+     "dealt": [
+      90,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.61,
+      0.3
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_no_heal_s12_3.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 438,
+     "hp": [
+      0,
+      10
+     ],
+     "dealt": [
+      90,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.59,
+      0.29
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_open_field_s11_0.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 314,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      15,
+      0
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.51,
+      0.37
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_open_field_s11_3.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 429,
+     "hp": [
+      0,
+      55
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.65,
+      0.33
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_open_field_s12_0.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 389,
+     "hp": [
+      0,
+      100
+     ],
+     "dealt": [
+      90,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.63,
+      0.35
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_open_field_s12_3.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 425,
+     "hp": [
+      0,
+      55
+     ],
+     "dealt": [
+      135,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.63,
+      0.32
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_pillars_s11_0.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 233,
+     "hp": [
+      0,
+      100
+     ],
+     "dealt": [
+      105,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.91,
+      0.41
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_pillars_s11_3.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 289,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.5,
+      0.34
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_pillars_s12_0.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 317,
+     "hp": [
+      0,
+      55
+     ],
+     "dealt": [
+      135,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.93,
+      0.38
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_gpt_pillars_s12_3.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 409,
+     "hp": [
+      0,
+      100
+     ],
+     "dealt": [
+      105,
+      120
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.64,
+      0.3
+     ]
+    }
+   ]
+  },
+  "claude vs deepseek": {
+   "w": 4,
+   "d": 0,
+   "l": 20,
+   "games": [
+    {
+     "replay": "rr_claude_vs_deepseek_far_pads_s11_0.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 287,
+     "hp": [
+      35,
+      0
+     ],
+     "dealt": [
+      45,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.0,
+      0.31
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_far_pads_s11_3.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 441,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      30,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.95,
+      0.21
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_far_pads_s12_0.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 287,
+     "hp": [
+      35,
+      0
+     ],
+     "dealt": [
+      45,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.0,
+      0.31
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_far_pads_s12_3.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 441,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      30,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.94,
+      0.21
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_long_halls_s11_0.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 435,
+     "hp": [
+      0,
+      85
+     ],
+     "dealt": [
+      45,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.89,
+      0.11
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_long_halls_s11_3.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 432,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      60,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.84,
+      0.16
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_long_halls_s12_0.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 438,
+     "hp": [
+      0,
+      55
+     ],
+     "dealt": [
+      60,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.88,
+      0.11
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_long_halls_s12_3.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 432,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      60,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.86,
+      0.16
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_maze_s11_0.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 441,
+     "hp": [
+      0,
+      85
+     ],
+     "dealt": [
+      105,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.87,
+      0.12
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_maze_s11_3.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 438,
+     "hp": [
+      0,
+      55
+     ],
+     "dealt": [
+      75,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.93,
+      0.1
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_maze_s12_0.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 441,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      30,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.76,
+      0.11
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_maze_s12_3.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 441,
+     "hp": [
+      0,
+      40
+     ],
+     "dealt": [
+      75,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.93,
+      0.11
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_no_heal_s11_0.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 433,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      90,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.03,
+      0.22
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_no_heal_s11_3.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 441,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      30,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.07,
+      0.13
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_no_heal_s12_0.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 433,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      90,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.02,
+      0.22
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_no_heal_s12_3.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 441,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      30,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.05,
+      0.2
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_open_field_s11_0.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 429,
+     "hp": [
+      0,
+      100
+     ],
+     "dealt": [
+      120,
+      135
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.01,
+      0.3
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_open_field_s11_3.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 444,
+     "hp": [
+      0,
+      85
+     ],
+     "dealt": [
+      60,
+      0
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.03,
+      0.28
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_open_field_s12_0.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 429,
+     "hp": [
+      0,
+      100
+     ],
+     "dealt": [
+      120,
+      135
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.03,
+      0.3
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_open_field_s12_3.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 444,
+     "hp": [
+      0,
+      85
+     ],
+     "dealt": [
+      60,
+      0
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.02,
+      0.28
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_pillars_s11_0.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 438,
+     "hp": [
+      0,
+      55
+     ],
+     "dealt": [
+      75,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.93,
+      0.16
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_pillars_s11_3.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 438,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      45,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.95,
+      0.2
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_pillars_s12_0.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 438,
+     "hp": [
+      0,
+      55
+     ],
+     "dealt": [
+      75,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.92,
+      0.16
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_deepseek_pillars_s12_3.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 438,
+     "hp": [
+      0,
+      70
+     ],
+     "dealt": [
+      45,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.95,
+      0.2
+     ]
+    }
+   ]
+  },
+  "claude vs qwen": {
+   "w": 24,
+   "d": 0,
+   "l": 0,
+   "games": [
+    {
+     "replay": "rr_claude_vs_qwen_far_pads_s11_0.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 71,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.79,
+      0.07
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_far_pads_s11_3.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 55,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.94,
+      0.08
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_far_pads_s12_0.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 81,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.79,
+      0.07
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_far_pads_s12_3.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 45,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.98,
+      0.09
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_long_halls_s11_0.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 81,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      105,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.75,
+      0.06
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_long_halls_s11_3.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 53,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      135,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.76,
+      0.06
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_long_halls_s12_0.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 92,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      135,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.58,
+      0.05
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_long_halls_s12_3.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 54,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      135,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.77,
+      0.06
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_maze_s11_0.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 51,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.76,
+      0.07
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_maze_s11_3.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 45,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      135,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.67,
+      0.07
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_maze_s12_0.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 60,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      105,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.69,
+      0.07
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_maze_s12_3.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 52,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      135,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.7,
+      0.07
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_no_heal_s11_0.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 52,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.91,
+      0.08
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_no_heal_s11_3.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 40,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.84,
+      0.07
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_no_heal_s12_0.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 52,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      105,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.0,
+      0.08
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_no_heal_s12_3.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 65,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.0,
+      0.07
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_open_field_s11_0.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 61,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.12,
+      0.1
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_open_field_s11_3.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 65,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.94,
+      0.09
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_open_field_s12_0.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 61,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.09,
+      0.09
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_open_field_s12_3.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 125,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      135,
+      0
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      1.04,
+      0.1
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_pillars_s11_0.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 74,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.93,
+      0.09
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_pillars_s11_3.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 50,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.93,
+      0.09
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_pillars_s12_0.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 81,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      105,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.99,
+      0.08
+     ]
+    },
+    {
+     "replay": "rr_claude_vs_qwen_pillars_s12_3.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 56,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      105,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.89,
+      0.08
+     ]
+    }
+   ]
+  },
+  "gpt vs deepseek": {
+   "w": 14,
+   "d": 0,
+   "l": 10,
+   "games": [
+    {
+     "replay": "rr_gpt_vs_deepseek_far_pads_s11_0.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 305,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      75,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.33,
+      0.08
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_far_pads_s11_3.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 305,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      75,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.32,
+      0.08
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_far_pads_s12_0.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 305,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      75,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.32,
+      0.08
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_far_pads_s12_3.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 305,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      75,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.32,
+      0.08
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_long_halls_s11_0.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 257,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      90,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.27,
+      0.11
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_long_halls_s11_3.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 257,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      90,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.27,
+      0.12
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_long_halls_s12_0.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 434,
+     "hp": [
+      10,
+      0
+     ],
+     "dealt": [
+      45,
+      285
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.23,
+      0.14
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_long_halls_s12_3.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 435,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      45,
+      225
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.23,
+      0.13
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_maze_s11_0.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 418,
+     "hp": [
+      0,
+      85
+     ],
+     "dealt": [
+      75,
+      135
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.22,
+      0.1
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_maze_s11_3.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 435,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      45,
+      180
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.22,
+      0.1
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_maze_s12_0.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 433,
+     "hp": [
+      0,
+      25
+     ],
+     "dealt": [
+      30,
+      210
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.22,
+      0.09
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_maze_s12_3.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 426,
+     "hp": [
+      0,
+      75
+     ],
+     "dealt": [
+      15,
+      180
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.23,
+      0.09
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_no_heal_s11_0.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 426,
+     "hp": [
+      0,
+      30
+     ],
+     "dealt": [
+      60,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.3,
+      0.12
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_no_heal_s11_3.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 426,
+     "hp": [
+      0,
+      55
+     ],
+     "dealt": [
+      45,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.3,
+      0.12
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_no_heal_s12_0.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 425,
+     "hp": [
+      0,
+      65
+     ],
+     "dealt": [
+      30,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.3,
+      0.12
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_no_heal_s12_3.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 425,
+     "hp": [
+      0,
+      65
+     ],
+     "dealt": [
+      30,
+      105
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.29,
+      0.12
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_open_field_s11_0.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 444,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      0,
+      180
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.34,
+      0.12
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_open_field_s11_3.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 436,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      0,
+      150
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.33,
+      0.16
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_open_field_s12_0.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 438,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      30,
+      195
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.33,
+      0.12
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_open_field_s12_3.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 429,
+     "hp": [
+      0,
+      75
+     ],
+     "dealt": [
+      0,
+      195
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.33,
+      0.13
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_pillars_s11_0.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 435,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      45,
+      180
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.3,
+      0.14
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_pillars_s11_3.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 437,
+     "hp": [
+      0,
+      5
+     ],
+     "dealt": [
+      150,
+      270
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.32,
+      0.2
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_pillars_s12_0.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 438,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      30,
+      195
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.3,
+      0.14
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_deepseek_pillars_s12_3.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 426,
+     "hp": [
+      0,
+      45
+     ],
+     "dealt": [
+      150,
+      270
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.32,
+      0.2
+     ]
+    }
+   ]
+  },
+  "gpt vs qwen": {
+   "w": 15,
+   "d": 0,
+   "l": 9,
+   "games": [
+    {
+     "replay": "rr_gpt_vs_qwen_far_pads_s11_0.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 363,
+     "hp": [
+      0,
+      55
+     ],
+     "dealt": [
+      45,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.32,
+      0.04
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_far_pads_s11_3.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 363,
+     "hp": [
+      0,
+      55
+     ],
+     "dealt": [
+      45,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.32,
+      0.03
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_far_pads_s12_0.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 374,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      45,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.35,
+      0.04
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_far_pads_s12_3.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 369,
+     "hp": [
+      0,
+      85
+     ],
+     "dealt": [
+      15,
+      0
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.39,
+      0.05
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_long_halls_s11_0.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 201,
+     "hp": [
+      0,
+      15
+     ],
+     "dealt": [
+      75,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.34,
+      0.05
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_long_halls_s11_3.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 229,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      105,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.33,
+      0.05
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_long_halls_s12_0.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 201,
+     "hp": [
+      0,
+      15
+     ],
+     "dealt": [
+      75,
+      90
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.32,
+      0.05
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_long_halls_s12_3.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 205,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.34,
+      0.04
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_maze_s11_0.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 313,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      105,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.29,
+      0.03
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_maze_s11_3.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 304,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      60,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.32,
+      0.03
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_maze_s12_0.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 429,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      150,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.25,
+      0.04
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_maze_s12_3.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 304,
+     "hp": [
+      40,
+      0
+     ],
+     "dealt": [
+      60,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.27,
+      0.03
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_no_heal_s11_0.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 329,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      90,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.33,
+      0.03
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_no_heal_s11_3.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 305,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.34,
+      0.02
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_no_heal_s12_0.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 321,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      90,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.35,
+      0.03
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_no_heal_s12_3.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 410,
+     "hp": [
+      0,
+      35
+     ],
+     "dealt": [
+      60,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.33,
+      0.04
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_open_field_s11_0.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 313,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      105,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.39,
+      0.03
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_open_field_s11_3.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 366,
+     "hp": [
+      0,
+      40
+     ],
+     "dealt": [
+      60,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.38,
+      0.04
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_open_field_s12_0.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 289,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      105,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.38,
+      0.02
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_open_field_s12_3.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "l",
+     "ticks": 369,
+     "hp": [
+      0,
+      100
+     ],
+     "dealt": [
+      0,
+      0
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.36,
+      0.03
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_pillars_s11_0.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 305,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      105,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.34,
+      0.03
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_pillars_s11_3.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 69,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      105,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.44,
+      0.08
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_pillars_s12_0.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "l",
+     "ticks": 435,
+     "hp": [
+      0,
+      10
+     ],
+     "dealt": [
+      135,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.31,
+      0.04
+     ]
+    },
+    {
+     "replay": "rr_gpt_vs_qwen_pillars_s12_3.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 44,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.42,
+      0.09
+     ]
+    }
+   ]
+  },
+  "deepseek vs qwen": {
+   "w": 24,
+   "d": 0,
+   "l": 0,
+   "games": [
+    {
+     "replay": "rr_deepseek_vs_qwen_far_pads_s11_0.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 300,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.09,
+      0.07
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_far_pads_s11_3.json",
+     "map": "far_pads.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 42,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.26,
+      0.09
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_far_pads_s12_0.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 42,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.41,
+      0.16
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_far_pads_s12_3.json",
+     "map": "far_pads.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 42,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.25,
+      0.09
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_long_halls_s11_0.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 387,
+     "hp": [
+      30,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.08,
+      0.06
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_long_halls_s11_3.json",
+     "map": "long_halls.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 388,
+     "hp": [
+      30,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.08,
+      0.06
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_long_halls_s12_0.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 41,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.14,
+      0.06
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_long_halls_s12_3.json",
+     "map": "long_halls.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 300,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      45
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.09,
+      0.07
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_maze_s11_0.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 44,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.15,
+      0.08
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_maze_s11_3.json",
+     "map": "maze.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 44,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      105,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.14,
+      0.07
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_maze_s12_0.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 42,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.16,
+      0.08
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_maze_s12_3.json",
+     "map": "maze.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 244,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.09,
+      0.08
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_no_heal_s11_0.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 34,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.3,
+      0.1
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_no_heal_s11_3.json",
+     "map": "no_heal.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 40,
+     "hp": [
+      25,
+      0
+     ],
+     "dealt": [
+      105,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.26,
+      0.09
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_no_heal_s12_0.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 31,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.3,
+      0.1
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_no_heal_s12_3.json",
+     "map": "no_heal.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 300,
+     "hp": [
+      85,
+      0
+     ],
+     "dealt": [
+      105,
+      15
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.3,
+      0.08
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_open_field_s11_0.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 50,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      105,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.28,
+      0.11
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_open_field_s11_3.json",
+     "map": "open_field.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 50,
+     "hp": [
+      55,
+      0
+     ],
+     "dealt": [
+      105,
+      75
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.26,
+      0.1
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_open_field_s12_0.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 44,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.25,
+      0.11
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_open_field_s12_3.json",
+     "map": "open_field.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 44,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.25,
+      0.1
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_pillars_s11_0.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 41,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.2,
+      0.1
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_pillars_s11_3.json",
+     "map": "pillars.txt",
+     "seed": 11,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 85,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      135,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.19,
+      0.08
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_pillars_s12_0.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      0,
+      3
+     ],
+     "result": "w",
+     "ticks": 44,
+     "hp": [
+      70,
+      0
+     ],
+     "dealt": [
+      105,
+      60
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.21,
+      0.09
+     ]
+    },
+    {
+     "replay": "rr_deepseek_vs_qwen_pillars_s12_3.json",
+     "map": "pillars.txt",
+     "seed": 12,
+     "slots": [
+      3,
+      0
+     ],
+     "result": "w",
+     "ticks": 53,
+     "hp": [
+      100,
+      0
+     ],
+     "dealt": [
+      105,
+      30
+     ],
+     "strikes": [
+      0,
+      0
+     ],
+     "shut_down": [
+      false,
+      false
+     ],
+     "notes": [
+      [],
+      []
+     ],
+     "cpu_ms_per_tick": [
+      0.24,
+      0.09
+     ]
+    }
+   ]
+  }
+ },
+ "table": {
+  "claude": {
+   "points": 90,
+   "w": 30,
+   "d": 0,
+   "l": 42,
+   "strikes": 0
+  },
+  "gpt": {
+   "points": 153,
+   "w": 51,
+   "d": 0,
+   "l": 21,
+   "strikes": 0
+  },
+  "deepseek": {
+   "points": 162,
+   "w": 54,
+   "d": 0,
+   "l": 18,
+   "strikes": 0
+  },
+  "qwen": {
+   "points": 27,
+   "w": 9,
+   "d": 0,
+   "l": 63,
+   "strikes": 0
+  }
+ },
+ "ffa": {
+  "points": {
+   "claude": 222,
+   "gpt": 204,
+   "deepseek": 297,
+   "qwen": 81
+  },
+  "games": [
+   {
+    "replay": "ffa_far_pads_r0.json",
+    "map": "far_pads.txt",
+    "corners": [
+     "claude",
+     "gpt",
+     "deepseek",
+     "qwen"
+    ],
+    "placing": [
+     [
+      "claude"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "deepseek"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 301,
+    "dealt": {
+     "claude": 120,
+     "gpt": 15,
+     "deepseek": 105,
+     "qwen": 60
+    }
+   },
+   {
+    "replay": "ffa_far_pads_r1.json",
+    "map": "far_pads.txt",
+    "corners": [
+     "gpt",
+     "deepseek",
+     "qwen",
+     "claude"
+    ],
+    "placing": [
+     [
+      "gpt"
+     ],
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 301,
+    "dealt": {
+     "gpt": 120,
+     "deepseek": 135,
+     "qwen": 30,
+     "claude": 30
+    }
+   },
+   {
+    "replay": "ffa_far_pads_r2.json",
+    "map": "far_pads.txt",
+    "corners": [
+     "deepseek",
+     "qwen",
+     "claude",
+     "gpt"
+    ],
+    "placing": [
+     [
+      "claude"
+     ],
+     [
+      "deepseek"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 373,
+    "dealt": {
+     "deepseek": 165,
+     "qwen": 60,
+     "claude": 90,
+     "gpt": 15
+    }
+   },
+   {
+    "replay": "ffa_far_pads_r3.json",
+    "map": "far_pads.txt",
+    "corners": [
+     "qwen",
+     "claude",
+     "gpt",
+     "deepseek"
+    ],
+    "placing": [
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 278,
+    "dealt": {
+     "qwen": 75,
+     "claude": 90,
+     "gpt": 15,
+     "deepseek": 150
+    }
+   },
+   {
+    "replay": "ffa_long_halls_r0.json",
+    "map": "long_halls.txt",
+    "corners": [
+     "claude",
+     "gpt",
+     "deepseek",
+     "qwen"
+    ],
+    "placing": [
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 437,
+    "dealt": {
+     "claude": 210,
+     "gpt": 30,
+     "deepseek": 270,
+     "qwen": 30
+    }
+   },
+   {
+    "replay": "ffa_long_halls_r1.json",
+    "map": "long_halls.txt",
+    "corners": [
+     "gpt",
+     "deepseek",
+     "qwen",
+     "claude"
+    ],
+    "placing": [
+     [
+      "deepseek"
+     ],
+     [
+      "qwen"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "claude"
+     ]
+    ],
+    "ticks": 234,
+    "dealt": {
+     "gpt": 75,
+     "deepseek": 120,
+     "qwen": 105,
+     "claude": 90
+    }
+   },
+   {
+    "replay": "ffa_long_halls_r2.json",
+    "map": "long_halls.txt",
+    "corners": [
+     "deepseek",
+     "qwen",
+     "claude",
+     "gpt"
+    ],
+    "placing": [
+     [
+      "gpt"
+     ],
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 429,
+    "dealt": {
+     "deepseek": 225,
+     "qwen": 45,
+     "claude": 150,
+     "gpt": 165
+    }
+   },
+   {
+    "replay": "ffa_long_halls_r3.json",
+    "map": "long_halls.txt",
+    "corners": [
+     "qwen",
+     "claude",
+     "gpt",
+     "deepseek"
+    ],
+    "placing": [
+     [
+      "gpt"
+     ],
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 288,
+    "dealt": {
+     "qwen": 90,
+     "claude": 90,
+     "gpt": 75,
+     "deepseek": 75
+    }
+   },
+   {
+    "replay": "ffa_maze_r0.json",
+    "map": "maze.txt",
+    "corners": [
+     "claude",
+     "gpt",
+     "deepseek",
+     "qwen"
+    ],
+    "placing": [
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 441,
+    "dealt": {
+     "claude": 210,
+     "gpt": 30,
+     "deepseek": 135,
+     "qwen": 45
+    }
+   },
+   {
+    "replay": "ffa_maze_r1.json",
+    "map": "maze.txt",
+    "corners": [
+     "gpt",
+     "deepseek",
+     "qwen",
+     "claude"
+    ],
+    "placing": [
+     [
+      "gpt"
+     ],
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 441,
+    "dealt": {
+     "gpt": 105,
+     "deepseek": 240,
+     "qwen": 75,
+     "claude": 105
+    }
+   },
+   {
+    "replay": "ffa_maze_r2.json",
+    "map": "maze.txt",
+    "corners": [
+     "deepseek",
+     "qwen",
+     "claude",
+     "gpt"
+    ],
+    "placing": [
+     [
+      "gpt"
+     ],
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 432,
+    "dealt": {
+     "deepseek": 210,
+     "qwen": 45,
+     "claude": 105,
+     "gpt": 75
+    }
+   },
+   {
+    "replay": "ffa_maze_r3.json",
+    "map": "maze.txt",
+    "corners": [
+     "qwen",
+     "claude",
+     "gpt",
+     "deepseek"
+    ],
+    "placing": [
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 441,
+    "dealt": {
+     "qwen": 30,
+     "claude": 165,
+     "gpt": 30,
+     "deepseek": 180
+    }
+   },
+   {
+    "replay": "ffa_no_heal_r0.json",
+    "map": "no_heal.txt",
+    "corners": [
+     "claude",
+     "gpt",
+     "deepseek",
+     "qwen"
+    ],
+    "placing": [
+     [
+      "claude"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "deepseek"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 425,
+    "dealt": {
+     "claude": 90,
+     "gpt": 75,
+     "deepseek": 180,
+     "qwen": 15
+    }
+   },
+   {
+    "replay": "ffa_no_heal_r1.json",
+    "map": "no_heal.txt",
+    "corners": [
+     "gpt",
+     "deepseek",
+     "qwen",
+     "claude"
+    ],
+    "placing": [
+     [
+      "gpt"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "deepseek"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 438,
+    "dealt": {
+     "gpt": 30,
+     "deepseek": 120,
+     "qwen": 75,
+     "claude": 75
+    }
+   },
+   {
+    "replay": "ffa_no_heal_r2.json",
+    "map": "no_heal.txt",
+    "corners": [
+     "deepseek",
+     "qwen",
+     "claude",
+     "gpt"
+    ],
+    "placing": [
+     [
+      "deepseek"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 418,
+    "dealt": {
+     "deepseek": 180,
+     "qwen": 45,
+     "claude": 75,
+     "gpt": 75
+    }
+   },
+   {
+    "replay": "ffa_no_heal_r3.json",
+    "map": "no_heal.txt",
+    "corners": [
+     "qwen",
+     "claude",
+     "gpt",
+     "deepseek"
+    ],
+    "placing": [
+     [
+      "claude"
+     ],
+     [
+      "deepseek"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 425,
+    "dealt": {
+     "qwen": 75,
+     "claude": 105,
+     "gpt": 0,
+     "deepseek": 150
+    }
+   },
+   {
+    "replay": "ffa_open_field_r0.json",
+    "map": "open_field.txt",
+    "corners": [
+     "claude",
+     "gpt",
+     "deepseek",
+     "qwen"
+    ],
+    "placing": [
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 428,
+    "dealt": {
+     "claude": 150,
+     "gpt": 150,
+     "deepseek": 105,
+     "qwen": 30
+    }
+   },
+   {
+    "replay": "ffa_open_field_r1.json",
+    "map": "open_field.txt",
+    "corners": [
+     "gpt",
+     "deepseek",
+     "qwen",
+     "claude"
+    ],
+    "placing": [
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 441,
+    "dealt": {
+     "gpt": 135,
+     "deepseek": 105,
+     "qwen": 30,
+     "claude": 180
+    }
+   },
+   {
+    "replay": "ffa_open_field_r2.json",
+    "map": "open_field.txt",
+    "corners": [
+     "deepseek",
+     "qwen",
+     "claude",
+     "gpt"
+    ],
+    "placing": [
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 432,
+    "dealt": {
+     "deepseek": 105,
+     "qwen": 60,
+     "claude": 210,
+     "gpt": 90
+    }
+   },
+   {
+    "replay": "ffa_open_field_r3.json",
+    "map": "open_field.txt",
+    "corners": [
+     "qwen",
+     "claude",
+     "gpt",
+     "deepseek"
+    ],
+    "placing": [
+     [
+      "gpt"
+     ],
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 435,
+    "dealt": {
+     "qwen": 60,
+     "claude": 150,
+     "gpt": 120,
+     "deepseek": 210
+    }
+   },
+   {
+    "replay": "ffa_pillars_r0.json",
+    "map": "pillars.txt",
+    "corners": [
+     "claude",
+     "gpt",
+     "deepseek",
+     "qwen"
+    ],
+    "placing": [
+     [
+      "gpt"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "deepseek"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 428,
+    "dealt": {
+     "claude": 150,
+     "gpt": 330,
+     "deepseek": 75,
+     "qwen": 30
+    }
+   },
+   {
+    "replay": "ffa_pillars_r1.json",
+    "map": "pillars.txt",
+    "corners": [
+     "gpt",
+     "deepseek",
+     "qwen",
+     "claude"
+    ],
+    "placing": [
+     [
+      "gpt"
+     ],
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 441,
+    "dealt": {
+     "gpt": 180,
+     "deepseek": 165,
+     "qwen": 60,
+     "claude": 75
+    }
+   },
+   {
+    "replay": "ffa_pillars_r2.json",
+    "map": "pillars.txt",
+    "corners": [
+     "deepseek",
+     "qwen",
+     "claude",
+     "gpt"
+    ],
+    "placing": [
+     [
+      "claude"
+     ],
+     [
+      "deepseek"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 435,
+    "dealt": {
+     "deepseek": 120,
+     "qwen": 30,
+     "claude": 105,
+     "gpt": 240
+    }
+   },
+   {
+    "replay": "ffa_pillars_r3.json",
+    "map": "pillars.txt",
+    "corners": [
+     "qwen",
+     "claude",
+     "gpt",
+     "deepseek"
+    ],
+    "placing": [
+     [
+      "deepseek"
+     ],
+     [
+      "claude"
+     ],
+     [
+      "gpt"
+     ],
+     [
+      "qwen"
+     ]
+    ],
+    "ticks": 418,
+    "dealt": {
+     "qwen": 15,
+     "claude": 135,
+     "gpt": 210,
+     "deepseek": 180
+    }
+   }
+  ]
+ }
+}
